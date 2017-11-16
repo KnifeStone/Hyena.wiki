@@ -1,4 +1,4 @@
-### 2. Paint的完全攻略
+
  Paint.setStyle(Style style) 设置绘制模式：默认值是 FILL  
   FILL 是填充模式;  
   STROKE 是画线模式（即勾边模式）;  
