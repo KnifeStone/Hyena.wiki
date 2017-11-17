@@ -1,16 +1,22 @@
 #### Path 添加子图形  
 
-addCircle(float x, float y, float radius, Direction dir) 添加圆  
-x, y, radius 这三个参数是圆的基本信息，最后一个参数 dir 是画圆的路径的方向。  
-addOval(float left, float top, float right, float bottom, Direction dir)  
-addOval(RectF oval, Direction dir) 添加椭圆  
+`添加圆`  
+drawArc(float left, float top, float right, float bottom, float startAngle, float sweepAngle, boolean useCenter, Paint paint)  
+`添加另一个 Path `  
+addPath(Path path)  
+`弧形或扇形 x, y, radius 这三个参数是圆的基本信息，最后一个参数 dir 是画圆的路径的方向`  
+addCircle(float x, float y, float radius, Direction dir)  
+`添加椭圆 `  
+addOval(float left, float top, float right, float bottom, Direction dir)    
+addOval(RectF oval, Direction dir)  
+`添加矩形 `  
 addRect(float left, float top, float right, float bottom, Direction dir)  
-addRect(RectF rect, Direction dir) 添加矩形
+addRect(RectF rect, Direction dir)  
+`添加圆角矩形 `  
 addRoundRect(RectF rect, float rx, float ry, Direction dir)  
 addRoundRect(float left, float top, float right, float bottom, float rx, float ry, Direction dir)  
 addRoundRect(RectF rect, float[] radii, Direction dir)  
-addRoundRect(float left, float top, float right, float bottom, float[] radii, Direction dir) 添加圆角矩形  
-addPath(Path path) 添加另一个 Path  
+addRoundRect(float left, float top, float right, float bottom, float[] radii, Direction dir)  
 
 #### Path 画线（直线或曲线）  
 
