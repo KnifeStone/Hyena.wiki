@@ -1,8 +1,8 @@
 `基础知识：绘制的坐标系，左上角的圆点是（0,0） 右下为正，左上为负`
 
-`填充颜色`</br>
+`填充颜色`<br>
 
-drawColor(@ColorInt int color)</br>
+drawColor(@ColorInt int color)<br>
 
 `画圆`</br>
 
@@ -20,8 +20,8 @@ drawText(String text, float x, float y, Paint paint)</br>
 `画自定义图形 `</br>
 drawPath(Path path, Paint paint)</br> 
 `画 Bitmap `</br>
-drawBitmap(Bitmap bitmap, float left, float top, Paint paint)</br>
-drawBitmap(Bitmap bitmap, Rect src, RectF dst, Paint paint)</br>
+drawBitmap(Bitmap bitmap, float left, float top, Paint paint)<br>
+drawBitmap(Bitmap bitmap, Rect src, RectF dst, Paint paint)<br>
 drawBitmap(Bitmap bitmap, Rect src, Rect dst, Paint paint)</br>
 drawBitmap(Bitmap bitmap, Matrix matrix, Paint paint)</br></br>
 `画点`</br>
