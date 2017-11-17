@@ -1,10 +1,15 @@
 `基础知识：绘制的坐标系，左上角的圆点是（0,0） 右下为正，左上为负`
 
 `填充颜色`</br>
+
 drawColor(@ColorInt int color)</br>
+
 `画圆`</br>
+
 drawCircle(float centerX, float centerY, float radius, Paint paint)</br>
+
 `画椭圆`</br>
+
 drawOval(float left, float top, float right, float bottom, Paint paint)</br> 
 `画矩形`</br>
 drawRect(float left, float top, float right, float bottom, Paint paint)</br> 
