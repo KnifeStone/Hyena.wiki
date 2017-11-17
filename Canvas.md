@@ -18,7 +18,7 @@ drawPath(Path path, Paint paint)<br>
 drawBitmap(Bitmap bitmap, float left, float top, Paint paint)<br>
 drawBitmap(Bitmap bitmap, Rect src, RectF dst, Paint paint)<br>
 drawBitmap(Bitmap bitmap, Rect src, Rect dst, Paint paint)<br>
-drawBitmap(Bitmap bitmap, Matrix matrix, Paint paint)<br><br>
+drawBitmap(Bitmap bitmap, Matrix matrix, Paint paint)<br>
 `画点`<br>
 drawPoint(float x, float y, Paint paint)<br> 
 `画点（批量）`<br>
