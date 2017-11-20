@@ -1,4 +1,3 @@
-## AndroidStudio插件
 
 * ###### [GsonFormat][GsonFormat]
 
