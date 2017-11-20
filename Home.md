@@ -11,6 +11,6 @@
 ##### Hyena介绍
 >[推荐仓库](https://github.com/KnifeStone/Hyena/wiki/%E6%8E%A8%E8%8D%90%E4%BB%93%E5%BA%93)<br>
 >[AndroidStudio插件](https://github.com/KnifeStone/Hyena/wiki/AndroidStudio%E6%8F%92%E4%BB%B6)<br>
->[冷门API](https://github.com/KnifeStone/Hyena/wiki/Cold API)<br>
+>[冷门API](https://github.com/KnifeStone/Hyena/wiki/Cold-API)<br>
 >[Gradle](https://github.com/KnifeStone/Hyena/wiki/Gradle)<br>
 >[Proguard-rules](https://github.com/KnifeStone/Hyena/wiki/Proguard-rules)<br>
