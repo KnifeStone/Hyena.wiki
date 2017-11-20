@@ -1,19 +1,4 @@
-* # 简单高效管理依赖库
-
-```
-=====菊个梨子  依赖微信sdk
-
-compile 'com.tencent.mm.opensdk:wechat-sdk-android-without-mta:1.0.2'
-
-=====单个modle 依赖单个库时
-（高效、没毛病 ）
-
-=====好个modle，依赖多个相同库
-升级的时候，需要修改多处，可能会有疏漏
-（低效、易出错）
-
-下面介绍统一管理依赖包的方法
-```
+* ##### 统一管理依赖包的方法
 
 ###### 使用步骤1.在根目录的build.gradle中配置的示例
 
@@ -56,7 +41,3 @@ dependencies {
     compile rootProject.ext.constraint_layout
 }
 ```
-
-一个有轻度洁癖的 [Hyena鬣狗快速开发库][Hyena] 
-
-[Hyena]:https://github.com/KnifeStone/Hyena
