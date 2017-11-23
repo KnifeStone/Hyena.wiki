@@ -4,6 +4,11 @@
 app:contentInsetStart="0dp"
 ```
 
+##### 重新创建菜单
+```
+Activity.invalidateOptionsMenu()
+```
+
 ###### activity的4种launchMode
 
 ```
