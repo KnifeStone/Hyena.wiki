@@ -38,3 +38,31 @@ android:autoSizeMaxTextSize="40sp"
 android:autoSizeMinTextSize="12sp"
 android:autoSizeStepGranularity="2sp"//步长
 ```
+
+###### 宽屏适配 18:9
+```
+<meta-data
+    android:name="android.max_aspect"
+    android:value="2.1"/>
+```
+
+###### 禁止截屏
+```
+getWindow().addFlags(WindowManager.LayoutParams.FLAG_SECURE);
+```
+
+###### 屏幕常亮
+```
+getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+```
+
+######
+```
+
+```
+
+######
+```
+
+```
+
