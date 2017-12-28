@@ -53,6 +53,12 @@ gson数据自动生成实体类
 告别postman，测试接口的功能
 ```
 
+* ###### EventBus 插件
+
+```
+列出所有接收的地方，列出所有发送事件的地方
+```
+
 [GsonFormat]:https://plugins.jetbrains.com/plugin/7654-gsonformat
 [PermissionsDispatcher plugin]:https://plugins.jetbrains.com/plugin/8349-permissionsdispatcher-plugin
 [Android Parcelable Code Generator]:https://plugins.jetbrains.com/plugin/7332-android-parcelable-code-generator
