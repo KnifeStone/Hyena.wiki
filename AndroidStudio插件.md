@@ -59,6 +59,12 @@ gson数据自动生成实体类
 列出所有接收的地方，列出所有发送事件的地方
 ```
 
+* ###### Android drawable preview
+
+```
+预览渲染可绘制而不是默认图标。支持二进制和矢量图像
+```
+
 [GsonFormat]:https://plugins.jetbrains.com/plugin/7654-gsonformat
 [PermissionsDispatcher plugin]:https://plugins.jetbrains.com/plugin/8349-permissionsdispatcher-plugin
 [Android Parcelable Code Generator]:https://plugins.jetbrains.com/plugin/7332-android-parcelable-code-generator
